@@ -1,7 +1,7 @@
 # 💫 About Me:
 Hey there! 👋 I'm Abolfazl
 
-I'm a Full-Stack Engineer with 3+ years of experience building fast, scalable, and user-friendly web applications.
+I'm a Full-Stack Developer with 3+ years of experience building fast, scalable, and user-friendly web applications.
 
 I work with JavaScript, TypeScript, React, Next.js, Node.js, and Express.js to build modern applications from frontend to backend. I'm experienced in developing responsive interfaces, REST APIs, authentication systems, database-driven applications, and data-intensive dashboards.
 
