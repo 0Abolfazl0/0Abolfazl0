@@ -1,5 +1,14 @@
 # 💫 About Me:
-Hey there! 👋 I'm Abolfazl<br><br>I'm a Frontend Developer who loves turning ideas into fast, beautiful, and fully responsive web applications.<br>I work mostly with React.js, Next.js, JavaScript (ES6+), and TypeScript to build modern, performant experiences.<br><br>Styling is my thing too – I use Tailwind CSS a lot to create clean, maintainable, and pixel-perfect designs.<br>I always focus on writing clean code, optimizing performance, and making sure everything works perfectly on mobile and desktop.<br><br>Feel free to reach out – let's create something awesome together 🚀
+Hey there! 👋 I'm Abolfazl
+
+I'm a Full-Stack Engineer with 3+ years of experience building fast, scalable, and user-friendly web applications.
+
+I work with JavaScript, TypeScript, React, Next.js, Node.js, and Express.js to build modern applications from frontend to backend. I'm experienced in developing responsive interfaces, REST APIs, authentication systems, database-driven applications, and data-intensive dashboards.
+
+I care about writing clean and maintainable code, optimizing performance, and building reliable user experiences. I also enjoy supporting junior developers through code reviews, mentorship, and sharing engineering best practices.
+
+Feel free to reach out – let's build something awesome together 🚀
+
 
 
 ## 🌐 Socials:
