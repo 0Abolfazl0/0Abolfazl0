@@ -6,59 +6,59 @@
 
 \<h3>Full-Stack Developer\</h3>
 
-\<p>Building modern web applications, scalable backend systems, and meaningful digital products.\</p>
+\<p>Designing, developing, and scaling modern web applications from frontend to backend.\</p>
 
 \</div>
 
-## About
+## About Me
 
-> Full-Stack Developer with 3+ years of experience building modern web applications, frontend architectures, backend services, and database-driven platforms.
+> Full-Stack Developer with 3+ years of experience building production-oriented web applications, scalable platforms, and complete software solutions using JavaScript, TypeScript, React, Next.js, and Node.js.
 
-- 📍 Based in **Iran / Mazandaran**
-- 💻 **Full-Stack Development:** React, Next.js, Node.js & TypeScript
-- ⚙️ **Backend Development:** Express.js, REST APIs, Authentication & API Architecture
-- 🗄️ **Databases:** PostgreSQL, MongoDB, Prisma & SQL/NoSQL
-- 🎨 **Frontend:** Next.js, React, Tailwind CSS & shadcn/ui
-- 🏗️ **Architecture:** SSR, Atomic Design, Scalable Applications & Performance Optimization
-- 👨‍🏫 **Mentorship:** Knowledge Sharing, Developer Mentoring & Team Collaboration
-- 🌍 **Collaboration:** Open to International Projects, Startups & Remote Opportunities
-- 🌐 [Portfolio / Website](https://bit-blaze.netlify.app)
+- 📍 Based in **Mazandaran, Iran**
+- 💻 **Full-Stack Development:** End-to-end web application development
+- ⚛️ **Frontend Engineering:** React, Next.js, TypeScript, SSR & Performance Optimization
+- ⚙️ **Backend Engineering:** Node.js, Express.js, RESTful APIs & Backend Architecture
+- 🗄️ **Database Management:** PostgreSQL, MongoDB, Prisma & SQL/NoSQL
+- 🔐 **API & Security:** Authentication, Authorization, Validation & Access Control
+- 🏗️ **Software Architecture:** Atomic Design, Modular Architecture & Maintainable Code
+- 👨‍🏫 **Mentorship:** Developer Mentoring, Knowledge Sharing & Technical Collaboration
+- 🌍 **Open to:** International Collaborations, Remote Projects & Startup Partnerships
+- 🌐 **Portfolio:** [bit-blaze.netlify.app](https://bit-blaze.netlify.app)
 
-*Focused on building complete products, solving real-world problems, and writing clean, maintainable code.*
+*I enjoy turning complex ideas into practical software solutions through thoughtful engineering, clean architecture, and continuous improvement.*
 
 ## Core Toolkit
 
-\<p align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/stack?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Tech Stack" />
-\</p>
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/stack?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Tech Stack" /> \</p>
 
-**Languages**
+**Programming Languages**
 
 JavaScript · TypeScript · SQL
 
-**Frontend**
+**Frontend Development**
 
 React · Next.js · Tailwind CSS · HTML5 · CSS3 · shadcn/ui
 
-**Backend**
+**Backend Development**
 
-Node.js · Express.js · REST APIs · Authentication · Authorization
+Node.js · Express.js · NestJS · RESTful APIs
 
-**Database & ORM**
+**Databases & ORM**
 
 PostgreSQL · MongoDB · Prisma
 
-**Tools & Workflow**
+**Development Tools**
 
 Git · GitHub · Docker · Postman · Swagger
 
 ## What I'm Working On
 
-- 🔭 Building full-stack applications and product platforms using Next.js, TypeScript and Node.js.
-- ⚙️ Developing backend services, RESTful APIs, authentication systems and database-driven applications.
-- 🌱 Exploring NestJS, FastAPI, advanced backend architecture and AI Engineering.
-- 🤝 Looking to collaborate with international developers, startups and software teams.
-- 👨‍🏫 Interested in mentoring developers and sharing practical programming knowledge.
+- 🔭 Building full-stack products and scalable web platforms with Next.js, TypeScript, and Node.js.
+- ⚙️ Designing RESTful APIs, database schemas, authentication flows, and backend services.
+- 🧩 Improving application architecture, code quality, performance, and maintainability.
+- 🌱 Exploring advanced backend engineering, NestJS, FastAPI, and AI Engineering.
+- 🤝 Collaborating with developers and teams on real-world software products.
+- 👨‍🏫 Sharing knowledge and helping other developers improve their engineering skills.
 
 ## Selected Work
 
@@ -66,14 +66,9 @@ Git · GitHub · Docker · Postman · Swagger
 
 ## Let's Connect
 
-\<p align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/social?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Social Links" />
-\</p>
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/social?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Social Links" /> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/0abolfazl0](https://github.com/0abolfazl0)">GitHub\</a> ·
-&#x20; \<a href="[https://bit-blaze.netlify.app](https://bit-blaze.netlify.app)">Website\</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/0abolfazl0](https://github.com/0abolfazl0)">GitHub\</a> ·   \<a href="[https://bit-blaze.netlify.app](https://bit-blaze.netlify.app)">Portfolio\</a> \</p>
 
 ## Activity
 
@@ -81,6 +76,14 @@ Git · GitHub · Docker · Postman · Swagger
 &#x20; \<img src="[https://www.gitskins.com/api/section/heatmap?username=0abolfazl0&theme=satan](https://www.gitskins.com/api/section/heatmap?username=0abolfazl0\&theme=satan)" alt="Abolfazl GitHub Contribution Activity" />
 \</p>
 
+\<div align="center">
+
+### Building. Engineering. Growing.
+
+*From ideas to architecture, from code to real-world products.*
+
+\</div>
+
 \<p align="center">
-&#x20; \<sub>Abolfazl Tagahvi · Building. Learning. Collaborating.\</sub>
+&#x20; \<sub>Abolfazl Tagahvi · Full-Stack Developer\</sub>
 \</p>
