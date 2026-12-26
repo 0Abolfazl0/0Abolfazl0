@@ -1,18 +1,110 @@
-# 💫 About Me:
-🔭 I’m currently working on Full-Stack web applications using Next.js, TypeScript & Node.js<br><br>👯 I’m looking to collaborate on Full-Stack projects, open-source projects & innovative startups<br><br>🤝 I’m looking for help with Backend Architecture, Software Testing & System Design<br><br>🌱 I’m currently learning Advanced Backend Development, NestJS, FastAPI & AI Engineering<br><br>💬 Ask me about JavaScript, TypeScript, React, Next.js, Node.js & Full-Stack Development<br><br>⚡ Fun fact: I started as a Frontend Developer, but my curiosity pushed me to explore the entire world of software development!
+## Profile Snapshot
 
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/00scary00_81821) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/0_abolfazl_taghavi_0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abolfazltaghavi) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@ABOLFAZL TAGHAVI) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:at9506270@gmail.com) 
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=0abolfazl0">
+    <img src="https://www.gitskins.com/api/section/hero?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Abolfazl GitHub Profile" />
+  </a>
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Elm](https://img.shields.io/badge/Elm-60B5CC?style=for-the-badge&logo=elm&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=0Abolfazl0&theme=merko&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=0Abolfazl0&theme=merko&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=0Abolfazl0&theme=merko&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<h2>Full-Stack Developer</h2>
 
----
-[![](https://komarev.com/ghpvc/?username=0Abolfazl0&icon=0&color=0)](https://visitcount.itsvg.in)
+<p>Building scalable applications, designing robust APIs, and turning ideas into real-world products.</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20To-Collaboration-success?style=flat-square" />
+</p>
+
+</div>
+
+## About Me
+
+I'm a **Full-Stack Developer with 3+ years of experience** building modern web applications, scalable platforms, and backend services.
+
+I enjoy working across the entire development lifecycle — from designing user interfaces and developing frontend architectures to building RESTful APIs, implementing authentication, and managing databases.
+
+- 💻 **Development:** Full-Stack Web Applications
+- ⚛️ **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- ⚙️ **Backend:** Node.js, Express.js, NestJS, RESTful APIs
+- 🗄️ **Databases:** PostgreSQL, MongoDB, Prisma ORM
+- 🔐 **Backend Concepts:** Authentication, Authorization, Validation & API Design
+- 🏗️ **Architecture:** SSR, Atomic Design, Scalable Application Architecture
+- 👨‍🏫 **Mentorship:** Helping developers grow through collaboration and knowledge sharing
+- 🌍 **Collaboration:** Open to international teams, startups and remote projects
+- 🌐 **Portfolio:** [bit-blaze.netlify.app](https://bit-blaze.netlify.app)
+
+*I believe great software is built through clean architecture, thoughtful engineering, continuous learning, and effective teamwork.*
+
+## Core Toolkit
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Abolfazl Tech Stack" />
+</p>
+
+### Technologies & Tools
+
+**Languages**
+
+JavaScript · TypeScript · SQL
+
+**Frontend**
+
+React · Next.js · Tailwind CSS · HTML5 · CSS3 · shadcn/ui
+
+**Backend**
+
+Node.js · Express.js · NestJS · REST APIs
+
+**Database & ORM**
+
+PostgreSQL · MongoDB · Prisma
+
+**Tools & Workflow**
+
+Git · GitHub · Docker · Postman · Swagger
+
+## What I'm Working On
+
+- 🔭 Building full-stack applications and product platforms using Next.js, TypeScript and Node.js.
+- ⚙️ Developing backend services, REST APIs, authentication systems and database-driven applications.
+- 🌱 Exploring advanced backend architecture, NestJS, FastAPI and AI engineering.
+- 🤝 Looking to collaborate with international developers, startups and software teams.
+- 👨‍🏫 Interested in mentoring developers and sharing practical programming knowledge.
+
+## Selected Work
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Abolfazl Selected Projects" />
+</p>
+
+## Let's Connect
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Social Links" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/0abolfazl0">GitHub</a> ·
+  <a href="https://bit-blaze.netlify.app">Portfolio</a>
+</p>
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=0abolfazl0&theme=satan" alt="GitHub Contribution Activity" />
+</p>
+
+<div align="center">
+
+### Building. Learning. Collaborating.
+
+*Turning ideas into software, one project at a time.*
+
+</div>
+
+<p align="center">
+  <sub>Designed with GitSkins · Abolfazl Tagahvi</sub>
+</p>
