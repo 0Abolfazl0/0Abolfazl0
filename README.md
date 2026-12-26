@@ -1,50 +1,36 @@
 ## Profile Snapshot
 
-<div align="center">
+\<div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=0abolfazl0">
-    <img src="https://www.gitskins.com/api/section/hero?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Abolfazl GitHub Profile" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&amp;utm_medium=readme\&amp;utm_campaign=header_image\&amp;utm_content=0abolfazl0](https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&amp;utm_medium=readme\&amp;utm_campaign=header_image\&amp;utm_content=0abolfazl0)">     \<img src="[https://www.gitskins.com/api/section/hero?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/hero?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl GitHub Profile" />   \</a> \</p>
 
-<h2>Full-Stack Developer</h2>
+\<h3>Full-Stack Developer\</h3>
 
-<p>Building scalable applications, designing robust APIs, and turning ideas into real-world products.</p>
+\<p>Building modern web applications, scalable backend systems, and meaningful digital products.\</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20To-Collaboration-success?style=flat-square" />
-</p>
+\</div>
 
-</div>
+## About
 
-## About Me
+> Full-Stack Developer with 3+ years of experience building modern web applications, frontend architectures, backend services, and database-driven platforms.
 
-I'm a **Full-Stack Developer with 3+ years of experience** building modern web applications, scalable platforms, and backend services.
+- 📍 Based in **Iran / Mazandaran**
+- 💻 **Full-Stack Development:** React, Next.js, Node.js & TypeScript
+- ⚙️ **Backend Development:** Express.js, REST APIs, Authentication & API Architecture
+- 🗄️ **Databases:** PostgreSQL, MongoDB, Prisma & SQL/NoSQL
+- 🎨 **Frontend:** Next.js, React, Tailwind CSS & shadcn/ui
+- 🏗️ **Architecture:** SSR, Atomic Design, Scalable Applications & Performance Optimization
+- 👨‍🏫 **Mentorship:** Knowledge Sharing, Developer Mentoring & Team Collaboration
+- 🌍 **Collaboration:** Open to International Projects, Startups & Remote Opportunities
+- 🌐 [Portfolio / Website](https://bit-blaze.netlify.app)
 
-I enjoy working across the entire development lifecycle — from designing user interfaces and developing frontend architectures to building RESTful APIs, implementing authentication, and managing databases.
-
-- 💻 **Development:** Full-Stack Web Applications
-- ⚛️ **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
-- ⚙️ **Backend:** Node.js, Express.js, NestJS, RESTful APIs
-- 🗄️ **Databases:** PostgreSQL, MongoDB, Prisma ORM
-- 🔐 **Backend Concepts:** Authentication, Authorization, Validation & API Design
-- 🏗️ **Architecture:** SSR, Atomic Design, Scalable Application Architecture
-- 👨‍🏫 **Mentorship:** Helping developers grow through collaboration and knowledge sharing
-- 🌍 **Collaboration:** Open to international teams, startups and remote projects
-- 🌐 **Portfolio:** [bit-blaze.netlify.app](https://bit-blaze.netlify.app)
-
-*I believe great software is built through clean architecture, thoughtful engineering, continuous learning, and effective teamwork.*
+*Focused on building complete products, solving real-world problems, and writing clean, maintainable code.*
 
 ## Core Toolkit
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Abolfazl Tech Stack" />
-</p>
-
-### Technologies & Tools
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/stack?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Tech Stack" />
+\</p>
 
 **Languages**
 
@@ -56,7 +42,7 @@ React · Next.js · Tailwind CSS · HTML5 · CSS3 · shadcn/ui
 
 **Backend**
 
-Node.js · Express.js · NestJS · REST APIs
+Node.js · Express.js · REST APIs · Authentication · Authorization
 
 **Database & ORM**
 
@@ -69,42 +55,32 @@ Git · GitHub · Docker · Postman · Swagger
 ## What I'm Working On
 
 - 🔭 Building full-stack applications and product platforms using Next.js, TypeScript and Node.js.
-- ⚙️ Developing backend services, REST APIs, authentication systems and database-driven applications.
-- 🌱 Exploring advanced backend architecture, NestJS, FastAPI and AI engineering.
+- ⚙️ Developing backend services, RESTful APIs, authentication systems and database-driven applications.
+- 🌱 Exploring NestJS, FastAPI, advanced backend architecture and AI Engineering.
 - 🤝 Looking to collaborate with international developers, startups and software teams.
 - 👨‍🏫 Interested in mentoring developers and sharing practical programming knowledge.
 
 ## Selected Work
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Abolfazl Selected Projects" />
-</p>
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/projects?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/projects?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Selected Projects" /> \</p>
 
 ## Let's Connect
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4" alt="Social Links" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/social?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Social Links" />
+\</p>
 
-<p align="center">
-  <a href="https://github.com/0abolfazl0">GitHub</a> ·
-  <a href="https://bit-blaze.netlify.app">Portfolio</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/0abolfazl0](https://github.com/0abolfazl0)">GitHub\</a> ·
+&#x20; \<a href="[https://bit-blaze.netlify.app](https://bit-blaze.netlify.app)">Website\</a>
+\</p>
 
-## GitHub Activity
+## Activity
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=0abolfazl0&theme=satan" alt="GitHub Contribution Activity" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/heatmap?username=0abolfazl0&theme=satan](https://www.gitskins.com/api/section/heatmap?username=0abolfazl0\&theme=satan)" alt="Abolfazl GitHub Contribution Activity" />
+\</p>
 
-<div align="center">
-
-### Building. Learning. Collaborating.
-
-*Turning ideas into software, one project at a time.*
-
-</div>
-
-<p align="center">
-  <sub>Designed with GitSkins · Abolfazl Tagahvi</sub>
-</p>
+\<p align="center">
+&#x20; \<sub>Abolfazl Tagahvi · Building. Learning. Collaborating.\</sub>
+\</p>
