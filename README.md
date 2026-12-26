@@ -1,18 +1,18 @@
 ## Profile Snapshot
 
-\<div align="center">
+<div align="center">
 
-\<p align="center">   \<a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&amp;utm_medium=readme\&amp;utm_campaign=header_image\&amp;utm_content=0abolfazl0](https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&amp;utm_medium=readme\&amp;utm_campaign=header_image\&amp;utm_content=0abolfazl0)">     \<img src="[https://www.gitskins.com/api/section/hero?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/hero?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl GitHub Profile" />   \</a> \</p>
+![Abolfazl GitHub Profile](https://www.gitskins.com/api/section/hero?username=0abolfazl0&theme=satan)
 
-\<h3>Full-Stack Developer\</h3>
+### Full-Stack Developer
 
-\<p>Designing, developing, and scaling modern web applications from frontend to backend.\</p>
+Designing, developing, and scaling modern web applications from frontend to backend.
 
-\</div>
+</div>
 
 ## About Me
 
-> Full-Stack Developer with 3+ years of experience building production-oriented web applications, scalable platforms, and complete software solutions using JavaScript, TypeScript, React, Next.js, and Node.js.
+Full-Stack Developer with 3+ years of experience building production-oriented web applications, scalable platforms, and complete software solutions using JavaScript, TypeScript, React, Next.js, and Node.js.
 
 - 📍 Based in **Mazandaran, Iran**
 - 💻 **Full-Stack Development:** End-to-end web application development
@@ -25,11 +25,15 @@
 - 🌍 **Open to:** International Collaborations, Remote Projects & Startup Partnerships
 - 🌐 **Portfolio:** [bit-blaze.netlify.app](https://bit-blaze.netlify.app)
 
-*I enjoy turning complex ideas into practical software solutions through thoughtful engineering, clean architecture, and continuous improvement.*
+I enjoy turning complex ideas into practical software solutions through thoughtful engineering, clean architecture, and continuous improvement.
 
 ## Core Toolkit
 
-\<p align="center">   \<img src="[https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/stack?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Tech Stack" /> \</p>
+<div align="center">
+
+![Abolfazl Tech Stack](https://www.gitskins.com/api/section/stack?username=0abolfazl0&theme=satan)
+
+</div>
 
 **Programming Languages**
 
@@ -62,28 +66,34 @@ Git · GitHub · Docker · Postman · Swagger
 
 ## Selected Work
 
-\<p align="center">   \<img src="[https://www.gitskins.com/api/section/projects?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/projects?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Selected Projects" /> \</p>
+<div align="center">
+
+![Abolfazl Selected Projects](https://www.gitskins.com/api/section/projects?username=0abolfazl0&theme=satan)
+
+</div>
 
 ## Let's Connect
 
-\<p align="center">   \<img src="[https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4](https://www.gitskins.com/api/section/social?username=0abolfazl0\&theme=satan\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202646281%3Fu%3D95a8b02046e231f5d8707963ff58620ce685b92b%26v%3D4)" alt="Abolfazl Social Links" /> \</p>
+<div align="center">
 
-\<p align="center">   \<a href="[https://github.com/0abolfazl0](https://github.com/0abolfazl0)">GitHub\</a> ·   \<a href="[https://bit-blaze.netlify.app](https://bit-blaze.netlify.app)">Portfolio\</a> \</p>
+![Abolfazl Social Links](https://www.gitskins.com/api/section/social?username=0abolfazl0&theme=satan)
+
+[GitHub](https://github.com/0abolfazl0) · [Portfolio](https://bit-blaze.netlify.app)
+
+</div>
 
 ## Activity
 
-\<p align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/section/heatmap?username=0abolfazl0&theme=satan](https://www.gitskins.com/api/section/heatmap?username=0abolfazl0\&theme=satan)" alt="Abolfazl GitHub Contribution Activity" />
-\</p>
+<div align="center">
 
-\<div align="center">
+![Abolfazl GitHub Contribution Activity](https://www.gitskins.com/api/section/heatmap?username=0abolfazl0&theme=satan)
 
 ### Building. Engineering. Growing.
 
 *From ideas to architecture, from code to real-world products.*
 
-\</div>
+</div>
 
-\<p align="center">
-&#x20; \<sub>Abolfazl Tagahvi · Full-Stack Developer\</sub>
-\</p>
+<p align="center">
+  <sub>Abolfazl Tagahvi · Full-Stack Developer</sub>
+</p>
